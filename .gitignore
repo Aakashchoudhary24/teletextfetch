@@ -1,0 +1,14 @@
+# Credentials and outputs
+config.txt
+fetch/*
+*.session
+
+# Python env and cache
+__pycache__/
+*.pyc
+venv/
+
+# Editor and system
+.vscode/
+.idea/
+*.log
